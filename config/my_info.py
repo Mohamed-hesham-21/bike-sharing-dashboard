@@ -1,7 +1,7 @@
 PROFILE = {
     "name": "Mohamed Hesham",
     "role": "AI & ML Engineer",
-    "photo": "assets/image.jpg",
+    "photo": "assets/Image.jpg",
     "bio": (
         "AI and Machine Learning Engineer, "
         "with hands-on experience in LLM evaluation, NLP, and turning raw data into clear, "
